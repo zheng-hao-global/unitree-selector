@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Unitree Product Selector</title>
+    <script>
+      // GitHub Pages serves this file for any path it does not know, so a shared deep
+      // link such as /en/products/g1 would otherwise show a 404. Send the visitor to the
+      // site root with the original path in the query; src/lib/redirect.ts restores it
+      // before the router starts. The base path is filled in at build time.
+      ;(function () {
+        var location = window.location
+        var base = '/unitree-selector'
+        var path = location.pathname.charAt(0) === '/' ? location.pathname : '/' + location.pathname
+        var query = location.search.replace(/^\?/, '')
+        var hash = location.hash.replace(/^#/, '')
+        location.replace(
+          location.origin +
+            base +
+            '/?p=' +
+            encodeURIComponent(path) +
+            (query ? '&q=' + encodeURIComponent(query) : '') +
+            (hash ? '&h=' + encodeURIComponent(hash) : ''),
+        )
+      })()
+    </script>
+  </head>
+  <body></body>
+</html>

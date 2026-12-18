@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Product photo not available yet">
+  <rect width="640" height="480" fill="#ffffff"/>
+  <g fill="none" stroke="#c9ced6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="276" y="120" width="88" height="72" rx="14"/>
+    <path d="M320 192v48"/>
+    <rect x="240" y="240" width="160" height="100" rx="18"/>
+    <path d="M240 270h-36v56M400 270h36v56M276 340v56M364 340v56"/>
+  </g>
+  <circle cx="303" cy="152" r="7" fill="#c9ced6"/>
+  <circle cx="337" cy="152" r="7" fill="#c9ced6"/>
+</svg>
