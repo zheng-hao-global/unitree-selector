@@ -1,0 +1,1 @@
+var e={title:`您希望机器人做什么？ — 宇树产品选型助手`,description:`介绍一下您的应用场景，找到合适的宇树机器人、配置和下一步。浏览全部型号、对比版本并索取报价。`},t={title:`精选产品`,subtitle:`先从这几款开始了解。`,cta:`查看全部产品`},n={title:`按类别浏览`,subtitle:`从最接近您项目的类别开始。`,count_one:`{{count}} 款产品`,count_other:`{{count}} 款产品`,empty:`该类别暂无产品。`},r={meta:e,featured:t,categories:n};export{n as categories,r as default,t as featured,e as meta};
