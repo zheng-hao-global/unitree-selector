@@ -1,0 +1,1 @@
+import{r as e}from"./wrench-Btok-clc.js";import{a as t}from"./icons-D6M3Jqjz.js";import{z as n}from"./index-DNPycAAH.js";var r=n();function i({icon:n,className:i}){let a=t[n]??e;return(0,r.jsx)(a,{className:i,"aria-hidden":`true`})}export{i as t};
