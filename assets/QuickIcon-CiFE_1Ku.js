@@ -1,1 +1,0 @@
-import{c as e,p as t}from"./icons-C-R6L-e6.js";import{V as n}from"./index-D3Ejz2JI.js";var r=n();function i({icon:n,className:i}){let a=e[n]??t;return(0,r.jsx)(a,{className:i,"aria-hidden":`true`})}export{i as t};
