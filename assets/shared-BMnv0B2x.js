@@ -1,0 +1,1 @@
+function e(e,t,n,r,i=[]){let a=`/images/solutions/${e}/${t}`,o=`${a}.webp`;return i.length===0?{src:o,width:n,height:r}:{src:o,width:n,height:r,srcSet:[`${o} ${n}w`,...i.map(e=>`${a}-${e}.webp ${e}w`)].join(`, `)}}export{e as t};
