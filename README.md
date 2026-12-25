@@ -1,4 +1,4 @@
-# Unitree Product Selector — V0.10.1 Public Beta
+# Unitree Product Selector — V0.10.2 Public Beta
 
 https://zheng-hao-global.github.io/unitree-selector/
 
