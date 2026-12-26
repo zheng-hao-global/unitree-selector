@@ -1,0 +1,1 @@
+import{N as e,Z as t,d as n}from"./index-DCr_RWXe.js";var r=e();function i({className:e}){let{t:i}=t(`common`);return(0,r.jsx)(`p`,{className:n(`text-xs leading-relaxed text-ink-subtle`,e),children:i(`price.note`)})}export{i as t};
