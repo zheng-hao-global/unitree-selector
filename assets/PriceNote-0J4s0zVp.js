@@ -1,1 +1,0 @@
-import{P as e,Q as t,d as n}from"./index-BGya24cJ.js";var r=e();function i({className:e}){let{t:i}=t(`common`);return(0,r.jsx)(`p`,{className:n(`text-xs leading-relaxed text-ink-subtle`,e),children:i(`price.note`)})}export{i as t};
