@@ -1,1 +1,0 @@
-import{$ as e,P as t,d as n}from"./index-CXFrc29A.js";var r=t();function i({className:t}){let{t:i}=e(`common`);return(0,r.jsx)(`p`,{className:n(`text-xs leading-relaxed text-ink-subtle`,t),children:i(`price.note`)})}export{i as t};
