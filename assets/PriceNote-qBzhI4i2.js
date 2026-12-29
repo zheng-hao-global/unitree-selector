@@ -1,0 +1,1 @@
+import{I as e,p as t,rt as n}from"./index-CWy09FKI.js";var r=e();function i({className:e}){let{t:i}=n(`common`);return(0,r.jsx)(`p`,{className:t(`text-xs leading-relaxed text-ink-subtle`,e),children:i(`price.note`)})}export{i as t};
